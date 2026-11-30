@@ -51,7 +51,7 @@ python3 crosswalk/compare_crosswalk.py OH_Math_-_Final.xlsx nodes.jsonl relation
 - state codes the sheet has wrong, found by matching the standard's wording;
 - how the draft rating compares with the analyst's rating.
 
-**Output:** a review workbook with one row per sheet row, plus a tab of links that only the Knowledge Graph has.
+**Output:** a review workbook with one row per sheet row, plus a tab of links that only the Knowledge Graph has. Both tabs show the CCSS and state standard wording next to the codes. Where the Knowledge Graph links a state standard to a different CCSS standard, that standard's wording is shown too.
 
 ## What we've learned so far (math, Knowledge Graph v1.17.0)
 
